@@ -21,11 +21,11 @@ The 8 columns are:
 
 3. PCR end (including primer) (required)
 
-4. Gene info (can be empty)
+4. Gene info (can be .)
 
-5. Score (can be empty)
+5. Score (can be .)
 
-6. Strand (can be empty)
+6. Strand (can be .)
 
 7. Insert start (excluding primer) (required)
 
